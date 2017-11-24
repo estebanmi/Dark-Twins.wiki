@@ -1,3 +1,3 @@
 # Game Vision
 
-![](https://ibb.co/kNnfL6)
+![](https://image.ibb.co/eZYLL6/3minmodelling.png)
