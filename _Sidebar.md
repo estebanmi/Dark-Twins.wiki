@@ -1,4 +1,4 @@
-**wiki**
+**Wiki**
 
 [Home](https://github.com/estebanmi/Dark-Twins/wiki)
 
