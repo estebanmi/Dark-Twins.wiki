@@ -2,6 +2,6 @@
 
 First proposal for game project
 
-[[File:AlienPistolUVs.png|thumb|pistol in 3ds]]
+[[File:3minmodelling.png|thumb|some speed models]]
 
 
