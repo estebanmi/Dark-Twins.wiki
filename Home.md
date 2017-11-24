@@ -2,6 +2,6 @@
 
 First proposal for game project
 
-[[File:3minmodelling.png|thumb|some speed models]]
+![](https://commons.wikimedia.org/wiki/File:3minmodelling.png)
 
 
