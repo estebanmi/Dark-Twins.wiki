@@ -2,7 +2,6 @@
 
 First proposal for game project
 
-![](https://ibb.co/ju7N06)
-
+[[File:AlienPistolUVs.png|thumb|pistol in 3ds]]
 
 
