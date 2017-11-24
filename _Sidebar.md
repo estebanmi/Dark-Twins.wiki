@@ -1,6 +1,6 @@
 **Wiki**
 
-[Home](https://github.com/estebanmi/Dark-Twins/wiki)
+* [Home](https://github.com/estebanmi/Dark-Twins/wiki)
 
 **Getting Started on Windows**
 
