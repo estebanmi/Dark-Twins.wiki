@@ -15,6 +15,7 @@
 1. button > Use
 
 
+
 ## **Twin Powers**
 
 **Twin 1:**
@@ -28,6 +29,7 @@ Passive > Psionic Blast (Blast anything within an area and creates a protecting 
 Active > Claws (Attack the nearest enemy)
 
 Passive > Psiquic Roar (EMP, disrupt electronic equipment for a short period)
+
 
 
 
