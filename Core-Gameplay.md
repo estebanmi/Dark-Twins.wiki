@@ -1,5 +1,6 @@
 * [Twin Powers](https://github.com/estebanmi/Dark-Twins/wiki/Core-Gameplay#twin-powers)
 * [2 Gameplays stealth/combat](https://github.com/estebanmi/Dark-Twins/wiki/Core-Gameplay#2-gameplays-stealth-or-combat)
+* [Soldiers](https://github.com/estebanmi/Dark-Twins/wiki/Core-Gameplay#soldier)
 
 **Elements List:**
 * twins
