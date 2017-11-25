@@ -1,4 +1,5 @@
-[Gameplay](https://github.com/estebanmi/Dark-Twins/wiki/Core-Gameplay#2-gameplays-stealth-or-combat)
+
+* [2 Gameplays stealth/combat](https://github.com/estebanmi/Dark-Twins/wiki/Core-Gameplay#2-gameplays-stealth-or-combat)
 
 **Elements List:**
 * twins
@@ -14,7 +15,7 @@
 1. button > Use
 
 
-## **Powers**
+## **Twin Powers**
 
 **Twin 1:**
 
