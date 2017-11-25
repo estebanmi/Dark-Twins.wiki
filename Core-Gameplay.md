@@ -2,6 +2,11 @@
 * [2 Gameplays stealth/combat](https://github.com/estebanmi/Dark-Twins/wiki/Core-Gameplay#2-gameplays-stealth-or-combat)
 * [Soldiers](https://github.com/estebanmi/Dark-Twins/wiki/Core-Gameplay#soldier)
 
+How it works?
+![](https://image.ibb.co/dHz0L6/Gameplay_Sketch.jpg)
+
+
+
 **Elements List:**
 * twins
 * soldier
