@@ -1,8 +1,7 @@
 # Dark-Twins GDD
 
-First proposal for game project
+## Propuesta de juego para proyecto UPC
 
-![](https://img00.deviantart.net/df4c/i/2006/140/d/c/dark_twin_wallpaper_by_darkjak.jpg)
 
 * [Game vision](https://github.com/estebanmi/Dark-Twins/wiki/Game-Vision)
 * [Core gameplay](https://github.com/estebanmi/Dark-Twins/wiki/Core-Gameplay) 
