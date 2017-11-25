@@ -15,12 +15,28 @@
 
 Twin 1:
 
-Active > Spectral Form (invisibilty and ignore some walls)
+Active > Spectral Form (invisibilty and ignore some walls for a short period)
 
-Passive > Psionic Blast (Blast anything within an area and creates a protecting field)
+Passive > Psionic Blast (Blast anything within an area and creates a protecting field or a short period)
 
 Twin 2:
 
 Active > Claws (Attack the nearest enemy)
 
-Passive > Psiquic Roar (EMP, disables all electric objects for a short period)
+Passive > Psiquic Roar (EMP, disrupt electronic equipment for a short period)
+
+
+
+## **2 Gameplays stealth or combat**
+
+**Stealth**                   
+
+Twin 1 active power       
+
+Twin 2 passive power  
+
+**Combat**     
+
+Twin 2 active power 
+
+Twin 1 passive power
