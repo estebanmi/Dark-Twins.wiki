@@ -3,7 +3,7 @@
 * [Soldiers](https://github.com/estebanmi/Dark-Twins/wiki/Core-Gameplay#soldier)
 
 How it works?
-![](https://image.ibb.co/dHz0L6/Gameplay_Sketch.jpg)
+![](https://preview.ibb.co/gYSy7m/Gameplay_Sketch.jpg)
 
 
 
