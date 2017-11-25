@@ -23,7 +23,7 @@
 
 Active > Spectral Form (invisibilty and ignore some walls for a short period)
 
-Passive > Psionic Blast (Blast anything within an area and creates a protecting field or a short period)
+Passive > Psionic Blast (Blast anything within an area and creates a protecting field for a short period)
 
 **Twin 2:**
 
