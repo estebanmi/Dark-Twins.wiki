@@ -1,5 +1,5 @@
 How it works?
-![](https://preview.ibb.co/gYSy7m/Gameplay_Sketch.jpg)
+![](https://preview.ibb.co/dshXiR/Gameplay_Sketch.jpg)
 
 Dark Twins = Zelda (Snes) + Metal Gear (PS1)
 
