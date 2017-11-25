@@ -46,3 +46,13 @@ Twin 2 passive power
 Twin 2 active power 
 
 Twin 1 passive power
+
+
+## **Soldier**
+
+**States:**
+
+1. Stand
+1. Patrolling
+1. Searching
+1. Combat
