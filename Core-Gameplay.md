@@ -12,6 +12,7 @@
 1. button > Use
 
 **Powers**
+
 Twin 1:
 
 Active > Spectral Form (invisibilty and ignore some walls)
