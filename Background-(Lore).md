@@ -1,1 +1,1 @@
-fsrgfdhdtghjdghdgh
+Un laboratorio secreto investiga poderes paranormales en humanos (niños) para darles uso militar, dos gemelas de 8 años se encuentran prisioneras y sometidas a todo tipo de pruebas. Su difunta madre se comunica con ellas para ayudarlas a escapar.
