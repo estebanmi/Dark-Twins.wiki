@@ -4,3 +4,7 @@
 * security camera
 * cell
 * security door
+
+**Controls:**
+button >
+button >
