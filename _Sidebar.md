@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/estebanmi/Dark-Twins/wiki)
 
-**Getting Started on Windows**
+**__________________**
 
 * [Game vision](https://github.com/estebanmi/Dark-Twins/wiki/Game-Vision)
 * [Core gameplay](https://github.com/estebanmi/Dark-Twins/wiki/Core-Gameplay) 
