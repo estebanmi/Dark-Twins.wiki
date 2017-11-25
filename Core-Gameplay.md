@@ -11,15 +11,16 @@
 1. button > Switch twin
 1. button > Use
 
-**Powers**
 
-Twin 1:
+## **Powers**
+
+**Twin 1:**
 
 Active > Spectral Form (invisibilty and ignore some walls for a short period)
 
 Passive > Psionic Blast (Blast anything within an area and creates a protecting field or a short period)
 
-Twin 2:
+**Twin 2:**
 
 Active > Claws (Attack the nearest enemy)
 
