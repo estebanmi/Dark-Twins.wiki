@@ -1,6 +1,6 @@
 **Dark-Twins GDD**
 
-* [Home](https://preview.ibb.co/gYSy7m/Gameplay_Sketch.jpg)
+* [Home](https://github.com/estebanmi/Dark-Twins/wiki)
 
 **Content**
 
