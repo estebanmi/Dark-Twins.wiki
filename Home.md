@@ -1,4 +1,4 @@
-# Dark-Twins GDD
+# Dark-Twins OLD GDD
 
 ## Propuesta de juego para proyecto UPC
 
