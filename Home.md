@@ -1,5 +1,5 @@
 
-## Propuesta de juego para proyecto UPC
+
 
 
 * [Game vision](https://github.com/estebanmi/Dark-Twins/wiki/Game-Vision)
